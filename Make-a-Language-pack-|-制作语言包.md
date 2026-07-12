@@ -5,6 +5,8 @@
 
 注意：**由于v1.7.4未发布，无法展示全部词条内容**
 
+语言包存放`/storage/emulated/0/Download/Operit/questionnaire/lang/`
+
 ### 1.地区语言包
 创建一个语言包如下：
 ```json
