@@ -1,9 +1,6 @@
 # How to make a Language pack | 制作你的语言包
 
 > 这是v1.7.4引入的新功能：多语言     
-> 目前v1.7.4还在开发之中，不过你现在可以预先制作语言包了
-
-注意：**由于v1.7.4未发布，无法展示全部词条内容**
 
 语言包存放`/storage/emulated/0/Download/Operit/questionnaire/lang/`
 
@@ -12,6 +9,7 @@
 ```json
 {
   "id": "zh_cn",
+  "author":"your_name",
   "lang": {
     "键": "值"
   }
@@ -26,6 +24,7 @@
 {
   "id": "mylangpack",
   "displayname":"我的语言包",
+  "author":"your_name",
   "lang": {
     "键": "值"
   }
@@ -40,6 +39,7 @@
     "zh_cn":"我的语言包",
     "en_us":"mylangpack"
   },
+  "author":"your_name",
   "lang": {
     "键": "值"
   }
