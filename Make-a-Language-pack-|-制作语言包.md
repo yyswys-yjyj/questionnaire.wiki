@@ -45,3 +45,43 @@
   }
 }
 ```
+
+
+### 细节比对
+#### any -> v1.7.4 
+引入语言包功能
+
+#### v1.7.4 -> v1.7.5
+##### 1.新增
+```json
+{
+  "add":{
+    "ui.market.langpack.title": "语言包市场",
+    "ui.market.langpack.refresh": "刷新",
+    "ui.market.langpack.download": "下载",
+    "ui.market.langpack.installed": "已安装",
+    "ui.market.langpack.loadFail": "加载市场列表失败",
+    "ui.market.langpack.downloadFail": "下载失败",
+    "ui.market.langpack.downloadSuccess": "下载成功",
+    "ui.market.langpack.publishTitle": "发布你的语言包",
+    "ui.market.langpack.publishDesc": "在 GitHub 提交 Issue 来发布你的语言包",
+    "ui.market.langpack.publishBtn": "在 GitHub 发布",
+    "ui.market.langpack.noItems": "暂无可用语言包",
+    "ui.market.langpack.fetching": "获取中...",
+    "ui.market.langpack.installing": "安装中...",
+    "ui.market.langpack.checkFail": "检查失败：",
+    "ui.market.langpack.version": "版本",
+    "ui.market.langpack.authorLabel": "作者",
+    "ui.market.langpack.reinstall": "重新安装",
+    "ui.market.langpack.manageTitle": "语言包管理",
+    "ui.market.langpack.manageRefresh": "请刷新",
+    "ui.market.langpack.manageEmpty": "当前无语言包",
+    "ui.market.langpack.manageDelete": "删除"
+  }
+}
+```
+
+##### 2.修改
+```
+ui.setting.builtinEn -> ui.setting.builtinLang
+```
