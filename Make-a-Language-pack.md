@@ -46,6 +46,11 @@
 }
 ```
 
+### 3.现在开始
+从仓库下载我们的语言包模板：
+https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/zh_cn_176.json
+https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_176.json
+
 
 ### 细节比对
 #### v1.7.5 -> v1.7.6
