@@ -53,6 +53,114 @@ https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_17A.j
 
 
 ### 细节比对
+#### v1.7.10 (17A) -> v1.8.0 (180)
+
+##### 1. 新增
+
+```json
+{
+  "add": {
+    "ui.setting.back": "返回",
+    "ui.setting.home.title": "设置首页",
+    "ui.setting.home.filled": "已填写问卷",
+    "ui.setting.home.filledCount": "%d 份",
+    "ui.setting.home.currentLang": "当前语言包",
+    "ui.setting.home.entries": "功能",
+    "ui.setting.page.appearance": "外观",
+    "ui.setting.page.appearance.desc": "主题、按钮布局、问卷布局与题型预览",
+    "ui.setting.page.behavior": "行为",
+    "ui.setting.page.behavior.desc": "时间输入、显示模式、严格度与历史记录",
+    "ui.setting.page.lang": "语言包",
+    "ui.setting.page.lang.desc": "扫描、切换语言包",
+    "ui.setting.page.drafts": "草稿",
+    "ui.setting.page.drafts.desc": "管理问卷草稿",
+    "ui.setting.page.update": "更新",
+    "ui.setting.page.update.desc": "版本检查、新版特性与更新历程",
+    "ui.setting.page.about": "关于",
+    "ui.setting.page.about.desc": "插件信息与作者",
+    "ui.setting.scheme.title": "方案管理",
+    "ui.setting.scheme.desc": "保存/导入问卷外观与行为方案",
+    "ui.setting.scheme.saveTitle": "保存当前设置为方案",
+    "ui.setting.scheme.nameReq": "请输入方案名称",
+    "ui.setting.scheme.namePlaceholder": "方案名称",
+    "ui.setting.scheme.saveBtn": "保存",
+    "ui.setting.scheme.exportTitle": "一键导出当前配置",
+    "ui.setting.scheme.exportBtn": "导出",
+    "ui.setting.scheme.exportResult": "方案字符串（复制以下内容以便分享）：",
+    "ui.setting.scheme.importTitle": "一键导入方案",
+    "ui.setting.scheme.importPlaceholder": "粘贴方案字符串...",
+    "ui.setting.scheme.importBtn": "导入",
+    "ui.setting.scheme.imported": "已应用导入的方案",
+    "ui.setting.scheme.importInvalid": "方案字符串无效",
+    "ui.setting.scheme.listTitle": "已保存的方案",
+    "ui.setting.scheme.empty": "暂无已保存方案",
+    "ui.setting.scheme.emptyHint": "在上方输入名称，保存当前外观与行为设置。",
+    "ui.setting.scheme.applyBtn": "应用",
+    "ui.setting.scheme.deleteBtn": "删除",
+    "ui.setting.scheme.deleted": "已删除方案",
+    "ui.setting.scheme.deleFail": "删除失败：",
+    "ui.setting.page.preview": "题型预览",
+    "ui.setting.page.preview.desc": "按当前主题与布局实时预览各题型渲染",
+    "ui.setting.preview.other": "其他…",
+    "ui.setting.preview.otherPlaceholder": "请输入自定义内容...",
+    "ui.setting.preview.star": "星",
+    "ui.setting.preview.starHint": "点击评分",
+    "ui.setting.preview.ratingVeryBad": "很差",
+    "ui.setting.preview.ratingBad": "较差",
+    "ui.setting.preview.ratingNormal": "一般",
+    "ui.setting.preview.ratingGood": "满意",
+    "ui.setting.preview.ratingVeryGood": "非常满意",
+    "ui.setting.preview.likertSelected": "已选: ",
+    "ui.setting.preview.npsPromoter": "推荐者",
+    "ui.setting.preview.npsPassive": "被动者",
+    "ui.setting.preview.npsDetractor": "贬损者",
+    "ui.setting.preview.npsScore": "评分: ",
+    "ui.setting.preview.npsMin": "0（不可能）",
+    "ui.setting.preview.npsMax": "10（非常可能）",
+    "ui.setting.qf.title": "题型过滤器",
+    "ui.setting.qf.desc": "控制问卷可使用的题型范围，以及是否允许必选和单选「其他」输入。",
+    "ui.setting.qf.useGlobal": "使用全局配置",
+    "ui.setting.qf.useGlobalOn": "使用全局配置（全部题型可用）",
+    "ui.setting.qf.customOn": "自定义题型过滤器",
+    "ui.setting.qf.types": "允许的题型",
+    "ui.setting.qf.toggled": "题型过滤器",
+    "ui.setting.qf.required": "允许必选",
+    "ui.setting.qf.requiredSwitch": "是否允许必选",
+    "ui.setting.qf.other": "允许单选「其他」",
+    "ui.setting.qf.otherSwitch": "是否允许单选「其他」",
+    "ui.setting.blocklist.title": "问卷屏蔽词",
+    "ui.setting.blocklist.desc": "问卷标题、描述与所有题目内容中出现下方任一屏蔽词时会被拦截。留空则不使用屏蔽检查器。",
+    "ui.setting.blocklist.placeholder": "输入屏蔽词...",
+    "ui.setting.blocklist.add": "添加",
+    "ui.setting.blocklist.empty": "请输入要屏蔽的词",
+    "ui.setting.blocklist.added": "已添加屏蔽词",
+    "ui.setting.blocklist.removed": "已移除屏蔽词",
+    "ui.setting.blocklist.none": "当前不使用屏蔽检查器",
+    "ui.setting.blocklist.count": " 个"
+  }
+}
+```
+
+##### 2. 修改
+
+```json
+{
+  "modified": {
+    "ui.form.submitBtn": "提交",
+    "ui.form.submitBtnFull": "提交问卷",
+    "ui.ask.saved": "已保存",
+    "ui.ask.started": "已出题，问卷ID已发送给 AI",
+    "ui.de.saved": "已保存到该草稿",
+    "ui.setting.saved": "已保存",
+    "ui.setting.foundPacks": "找到 %d 个语言包",
+    "ui.setting.switched": "已切换语言包，界面已立即生效",
+    "ui.setting.latestVerText": "已是最新版 v",
+    "ui.market.source.confirm": "确认无误",
+    "ui.market.source.done": "完成添加",
+    "ui.market.source.isDefault": "默认"
+  }
+}
+```
 #### v1.7.5 -> v1.7.10
 ##### 1. 新增
 
