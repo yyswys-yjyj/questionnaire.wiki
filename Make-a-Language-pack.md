@@ -48,8 +48,8 @@
 
 ### 3.现在开始
 从仓库下载我们的语言包模板：     
-https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/zh_cn_17A.json      
-https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_17A.json
+https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/zh_cn_t.json      
+https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_t.json
 
 
 ### 细节比对
