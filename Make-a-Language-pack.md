@@ -143,6 +143,11 @@ https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_17A.j
 
 ##### 2. 修改
 
+:::tip[]
+Tips:
+主要是去掉了emoji，可以忽略此处改动
+:::
+
 ```json
 {
   "modified": {
