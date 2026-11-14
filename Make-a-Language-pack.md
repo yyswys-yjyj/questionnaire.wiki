@@ -53,6 +53,160 @@ https://github.com/yyswys-yjyj/questionnaire/blob/main/lang_template/en_us_t.jso
 
 
 ### 细节比对
+#### v1.8.0 (180) -> v1.8.1 (181)
+
+##### 1. 新增
+
+```json
+{
+  "add": {
+    "displayname": {
+      "zh_cn": "简体中文",
+      "en_us": "Chinese (Simplified)"
+    },
+    "ui.ask.saved": "已保存",
+    "ui.ask.started": "已出题，问卷ID已发送给 AI",
+    "ui.de.type.confirm": "确定",
+    "ui.de.type.number": "数字",
+    "ui.de.numMin": "最小值",
+    "ui.de.numMax": "最大值",
+    "ui.de.numStep": "步长",
+    "ui.de.numUnit": "单位",
+    "ui.de.numPlaceholder": "可空",
+    "ui.form.err.numField": "第%s题 %s 必须是数字",
+    "ui.form.err.numRange": "第%s题 min 不能大于 max",
+    "ui.form.err.numUnit": "第%s题 unit 必须是字符串",
+    "ui.form.errRequired": "此题为必答题，请填写",
+    "ui.form.requiredHint": "必答",
+    "ui.form.charUnit": "字",
+    "ui.form.pickedCount": "已选 %s / %d 项",
+    "ui.form.selectAll": "全选",
+    "ui.form.deselectAll": "取消全选",
+    "ui.form.scrollHint": "共 %s 项，可上下滑动 ↑↓",
+    "ui.form.err.qfRequired": "第%s题使用了必选(required)，但题型过滤器已禁用必选",
+    "ui.form.err.qfOther": "第%s题（%s）使用了\"其他\"输入(enableOther)，但题型过滤器已禁用单选\"其他\"",
+    "ui.form.confirmed": "已确认",
+    "ui.form.notConfirmed": "未确认",
+    "ui.form.longPressToConfirm": "长按确认",
+    "ui.form.confirmedHint": "已确认，点击可取消",
+    "ui.setting.type.confirm": "确认",
+    "ui.setting.type.number": "数字",
+    "ui.setting.preview.confirm": "确认项",
+    "ui.setting.preview.confirmText": "我已阅读并同意上述内容",
+    "ui.setting.preview.number": "数字输入",
+    "ui.setting.preview.numberUnit": "个",
+    "ui.setting.home.bannerSub": "AI 问卷提问·设置",
+    "ui.setting.home.bannerNote": "主题 / 布局 / 行为、语言包、草稿与更新，全在这里",
+    "ui.setting.themeDesc": "切换问卷题型的交互形态",
+    "ui.setting.history.toggleDesc": "保留每次填写记录，方便回溯",
+    "ui.setting.scheme.copied": "已复制到剪贴板",
+    "ui.setting.scheme.copyFail": "复制失败: ",
+    "ui.setting.modern": "现代",
+    "ui.setting.layout.segContinuous": "连续",
+    "ui.setting.layout.segCompact": "紧凑",
+    "ui.setting.qLayout.lockedByModern": "现代化主题固定为每页 3 题",
+    "ui.setting.layout.lockedByModern": "现代主题下按钮布局已锁定为竖排",
+    "ui.setting.modernDesc": "现代"
+  }
+}
+```
+
+##### 2. 修改
+
+| 键名 | v1.8.0 (180) | v1.8.1 (181) |
+|------|--------------|--------------|
+| `ui.form.likertNeutral` | "一般"（存在） | 已删除（见第3节） |
+| `ui.form.remindMsg` | "⚠️ " | 已删除（见第3节） |
+| `ui.setting.lang.scanning` | "扫描中..." | 已删除（见第3节） |
+| `ui.setting.lang.switch` | "切换" | 已删除（见第3节） |
+| `ui.setting.lang.none` | "内置语言包" | 已删除（见第3节） |
+| `ui.setting.strictDesc` | "检查全部语法" | 已删除（见第3节） |
+| `ui.setting.strictDescRelaxed` | "放行非致命错误" | 已删除（见第3节） |
+| `ui.setting.lang.loadFail` | "语言包加载失败：" | 已删除（见第3节） |
+| `ui.setting.switchFail` | "切换失败：" | 已删除（见第3节） |
+| `ui.setting.layout.rowDesc` | "一行一个（突出）" | 已删除（见第3节） |
+| `ui.setting.layout.scrollDesc` | "LazyRow滑动（经典）" | 已删除（见第3节） |
+| `ui.setting.layout.continuousDesc` | "连续显示（经典）" | 已删除（见第3节） |
+| `ui.setting.layout.compactDesc` | "紧凑翻页（新版，分页）" | 已删除（见第3节） |
+| `ui.setting.timePickerDesc` | "按钮选择器（时/分/秒按钮）" | 已删除（见第3节） |
+| `ui.setting.timeInputDesc` | "手动输入（hh:mm:ss格式）" | 已删除（见第3节） |
+| `ui.setting.displayHiddenDesc` | "显示源码（不渲染问卷）" | 已删除（见第3节） |
+| `ui.setting.displayBlockedDesc` | "拦截显示（警告页）" | 已删除（见第3节） |
+| `ui.setting.preview.ratingExample` | "3星 - 一般" | 已删除（见第3节） |
+| `ui.setting.preview.npsExample` | "评分：7（被动者）" | 已删除（见第3节） |
+| `ui.setting.preview.second` | "秒" | 已删除（见第3节） |
+| `ui.market.langpack.loadFail` | "加载市场列表失败" | 已删除（见第3节） |
+| `ui.market.langpack.downloadFail` | "下载失败" | 已删除（见第3节） |
+| `ui.market.langpack.downloadSuccess` | "下载成功" | 已删除（见第3节） |
+| `ui.market.langpack.publishTitle` | "发布你的语言包" | 已删除（见第3节） |
+| `ui.market.langpack.publishDesc` | "在 GitHub 提交 Issue 来发布你的语言包" | 已删除（见第3节） |
+| `ui.market.langpack.publishBtn` | "在 GitHub 发布" | 已删除（见第3节） |
+| `ui.market.langpack.installing` | "安装中..." | 已删除（见第3节） |
+| `ui.market.langpack.checkFail` | "检查失败：" | 已删除（见第3节） |
+| `ui.market.langpack.reinstall` | "重新安装" | 已删除（见第3节） |
+| `ui.market.langpack.fillBoth` | "请填写邮箱和JSON内容" | 已删除（见第3节） |
+| `ui.market.langpack.submitting` | "提交中..." | 已删除（见第3节） |
+| `ui.market.langpack.submitFail` | "提交失败: " | 已删除（见第3节） |
+
+##### 3. 删除
+
+```json
+{
+  "delete": {
+    "ui.form.version": "版本",
+    "ui.form.type": "类型",
+    "ui.form.questions": "题目数",
+    "ui.form.fingerprint": "指纹",
+    "ui.form.expired": "已过期",
+    "ui.form.expiredHint": "该问卷已过期",
+    "ui.form.collapsedHint": "点击展开",
+    "ui.form.sectionResult": "结果",
+    "ui.form.rollSpec": "卷谱",
+    "ui.form.parseError": "解析失败",
+    "ui.form.invalidFormat": "格式错误",
+    "ui.form.historyFill": "一键补全",
+    "ui.form.starLabel": " 星 - ",
+    "ui.form.likertNeutral": "一般",
+    "ui.form.timeSelected": "已选: ",
+    "ui.form.rollSpecLabel": "卷谱: ",
+    "ui.form.remindMsg": "⚠️ ",
+    "ui.setting.lang.current": "当前语言",
+    "ui.setting.lang.scan": "扫描语言包",
+    "ui.setting.lang.scanning": "扫描中...",
+    "ui.setting.lang.switch": "切换",
+    "ui.setting.lang.none": "内置语言包",
+    "ui.setting.strictDesc": "检查全部语法",
+    "ui.setting.strictDescRelaxed": "放行非致命错误",
+    "ui.setting.lang.loadFail": "语言包加载失败：",
+    "ui.setting.switchFail": "切换失败：",
+    "ui.setting.layout.rowDesc": "一行一个（突出）",
+    "ui.setting.layout.scrollDesc": "LazyRow滑动（经典）",
+    "ui.setting.layout.continuousDesc": "连续显示（经典）",
+    "ui.setting.layout.compactDesc": "紧凑翻页（新版，分页）",
+    "ui.setting.timePickerDesc": "按钮选择器（时/分/秒按钮）",
+    "ui.setting.timeInputDesc": "手动输入（hh:mm:ss格式）",
+    "ui.setting.displayHiddenDesc": "显示源码（不渲染问卷）",
+    "ui.setting.displayBlockedDesc": "拦截显示（警告页）",
+    "ui.setting.preview.ratingExample": "3星 - 一般",
+    "ui.setting.preview.npsExample": "评分：7（被动者）",
+    "ui.setting.preview.second": "秒",
+    "ui.market.langpack.loadFail": "加载市场列表失败",
+    "ui.market.langpack.downloadFail": "下载失败",
+    "ui.market.langpack.downloadSuccess": "下载成功",
+    "ui.market.langpack.publishTitle": "发布你的语言包",
+    "ui.market.langpack.publishDesc": "在 GitHub 提交 Issue 来发布你的语言包",
+    "ui.market.langpack.publishBtn": "在 GitHub 发布",
+    "ui.market.langpack.installing": "安装中...",
+    "ui.market.langpack.checkFail": "检查失败：",
+    "ui.market.langpack.reinstall": "重新安装",
+    "ui.market.langpack.fillBoth": "请填写邮箱和JSON内容",
+    "ui.market.langpack.submitting": "提交中...",
+    "ui.market.langpack.submitFail": "提交失败: "
+  }
+}
+```
+
+
 #### v1.7.10 (17A) -> v1.8.0 (180)
 
 ##### 1. 新增
